@@ -78,7 +78,7 @@ export default function Services() {
           ))}
         </div>
 
-        <div className="bg-primary text-white p-12 lg:p-20 relative overflow-hidden">
+        <div className="bg-primary text-white p-8 sm:p-12 lg:p-20 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl" />
           
           <div className="relative z-10 grid lg:grid-cols-2 gap-12 items-center">

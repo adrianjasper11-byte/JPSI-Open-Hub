@@ -20,7 +20,7 @@ export default function Hero() {
               <span className="inline-block px-4 py-1.5 mb-6 text-xs font-semibold tracking-widest text-accent uppercase border border-accent/30 bg-accent/5">
                 Expert Guidance • 16 Years Experience
               </span>
-              <h1 className="text-6xl md:text-8xl font-heading font-medium leading-[1.1] mb-8 tracking-tight">
+              <h1 className="text-4xl sm:text-6xl md:text-8xl font-heading font-medium leading-[1.1] mb-8 tracking-tight">
                 Unlock Your <span className="italic text-accent">True Potential</span> in the IT Landscape.
               </h1>
               <p className="text-xl text-muted-foreground mb-10 leading-relaxed font-light max-w-xl">

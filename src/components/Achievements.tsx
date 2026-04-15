@@ -59,7 +59,7 @@ export default function Achievements() {
           <motion.h2 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-6xl font-heading font-medium mb-6"
+            className="text-3xl sm:text-4xl md:text-6xl font-heading font-medium mb-6"
           >
             Milestones of a <span className="italic text-accent">Distinguished</span> Career.
           </motion.h2>

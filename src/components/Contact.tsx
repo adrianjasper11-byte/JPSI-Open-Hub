@@ -61,7 +61,7 @@ export default function Contact() {
             className="p-10 bg-muted/30 border border-border"
           >
             <form className="space-y-6">
-              <div className="grid grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div className="space-y-2">
                   <label className="text-xs uppercase tracking-widest font-bold">First Name</label>
                   <input type="text" className="w-full bg-white border border-border p-4 focus:outline-none focus:border-accent transition-colors" placeholder="John" />
